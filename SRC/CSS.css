@@ -1,0 +1,31 @@
+/*
+ * ╔══════════════════════════════════════════════════════════════╗
+ * ║       SISTEMA DE DISEÑO CORPORATIVO — GRUPO ORTIZ       ║
+ * ║                     Hospital Concesión                      ║
+ * ╚══════════════════════════════════════════════════════════════╝
+ *
+ * Paleta:
+ *   --co-rojo      #b91c1c  → Acento primario (botones, bordes activos)
+ *   --co-negro     #111111  → Cabeceras de paneles, sidebar
+ *   --co-header    #0a0a0a  → Header topbar, pie de sidebar
+ *   --co-bg        #f8fafc  → Fondo de página (slate-50)
+ *
+ * Uso:
+ *   Todos los templates heredan de base.html que ya carga este archivo.
+ *   Usar las clases .co-* para mantener consistencia visual entre módulos.
+ *   NO usar colores hardcodeados en los templates — referenciar estas clases.
+ */
+
+/* ──────────────────────────────────────────
+   1. VARIABLES GLOBALES (CSS Custom Props)
+   ────────────────────────────────────────── */
+:root {
+    --co-rojo:    #b91c1c;
+    --co-rojo-hover: #991b1b;
+    --co-negro:   #111111;
+    --co-header:  #0a0a0a;
+    --co-bg:      #f8fafc;
+    --co-borde:   #e2e8f0;   /* slate-200 */
+    --co-texto:   #1e293b;   /* slate-800 */
+    --co-suave:   #64748b;   /* slate-500 */
+}
